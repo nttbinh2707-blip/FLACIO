@@ -440,6 +440,12 @@
     flex: none;
     height: 100px;
   }
+  .category_list_1:hover::after {
+    width: 44%;
+  }
+  .category_list_1::after {
+    left: 28%;
+  }
 }
 @media (max-width: 537px) {
   .category_list {
@@ -525,7 +531,7 @@
     padding: 10px;
   }
   .category_list {
-    padding: 20px 10px 10px 10px;
+    padding: 0px 10px 10px 10px;
   }
   .conten {
     padding: 20px 0;
@@ -545,6 +551,16 @@
   }
   .banner_4 {
     padding: 10px;
+  }
+  .category_list_1 img {
+    margin-top: 20px;
+    width: 100%;
+  }
+  .category_list_1:hover::after {
+    width: 41%;
+  }
+  .category_list_1::after {
+    left: 30%;
   }
 }
 @media (max-width: 365px) {
@@ -578,5 +594,11 @@
     font-size: 15px;
     width: 40%;
     left: 30%;
+  }
+  .category_list_1:hover::after {
+    width: 47%;
+  }
+  .category_list_1::after {
+    left: 27%;
   }
 }
