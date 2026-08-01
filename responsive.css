@@ -536,9 +536,6 @@
   .conten {
     padding: 20px 0;
   }
-  .product_list {
-    padding: 10px;
-  }
   .banner_2 {
     padding: 10px;
   }
@@ -552,9 +549,12 @@
   .banner_4 {
     padding: 10px;
   }
+  .category_list {
+    padding: 0;
+  }
   .category_list_1 img {
     margin-top: 20px;
-    /* width: 90%; */
+    width: 91%;
   }
   .category_list_1:hover::after {
     width: 41%;
