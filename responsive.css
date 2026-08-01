@@ -502,9 +502,6 @@
   .content_banner_1 {
     display: none;
   }
-  .banner_3 {
-    flex-wrap: wrap;
-  }
   .banner_3_1 {
     width: 100%;
   }
@@ -520,20 +517,6 @@
   }
   .footer_2_2 ul li {
     font-size: 14px;
-  }
-}
-@media (max-width: 365px) {
-  .icon_header ul {
-    display: none;
-  }
-  .icon_header_1 {
-    margin-right: 10px;
-  }
-  .footer_2_2 ul {
-    gap: 8px;
-  }
-  .footer_2_2 ul li {
-    font-size: 12px;
   }
   .header {
     padding: 0;
@@ -554,6 +537,7 @@
     padding: 0;
   }
   .banner_3 {
+    flex-wrap: wrap;
     padding: 0;
   }
   .feedback {
@@ -567,6 +551,20 @@
   }
   .footer_2 {
     padding: 0;
+  }
+}
+@media (max-width: 365px) {
+  .icon_header ul {
+    display: none;
+  }
+  .icon_header_1 {
+    margin-right: 10px;
+  }
+  .footer_2_2 ul {
+    gap: 8px;
+  }
+  .footer_2_2 ul li {
+    font-size: 12px;
   }
   .content_banner_2_2 h6 {
     font-size: 28px;
